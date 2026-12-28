@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Mohasin Asif C K — AI Engineer @ iHub Robotics" width="100%" />
+<img src="./assets/gemini-svg.svg" alt="Mohasin Asif C K — AI Engineer @ iHub Robotics" width="100%" />
 
 <br />
 
