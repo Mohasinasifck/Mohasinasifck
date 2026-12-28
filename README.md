@@ -118,12 +118,18 @@ exploring:   [Deep RL (MuJoCo / CleanRL), VLA Agents, GPU Programming with Trito
 ### GitHub Analytics
 
 <div align="center">
-  <img height="155" src="https://github-stats-extended.vercel.app/api?username=Mohasinasifck&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
-  <img height="155" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohasinasifck&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+  <a href="https://github.com/Mohasinasifck">
+    <img width="56%" src="https://github-stats-extended.vercel.app/api?username=Mohasinasifck&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/Mohasinasifck?tab=repositories">
+    <img width="41%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohasinasifck&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+  </a>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mohasinasifck&bg_color=00000000&color=8B949E&line=58A6FF&point=58A6FF&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <a href="https://github.com/Mohasinasifck#js-contribution-activity">
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mohasinasifck&bg_color=00000000&color=8B949E&line=58A6FF&point=58A6FF&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  </a>
 </div>
 
 ---
