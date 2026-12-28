@@ -1,134 +1,146 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
-  <title id="title">Mohasin Asif C K — AI Engineer at iHub Robotics</title>
-  <desc id="description">Robotics, computer vision and edge AI. A robotic arm reaches for a mint cube framed by a vision tracker.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Mohasin Asif C K - AI Engineer at iHub Robotics">
   <defs>
-    <linearGradient id="background" x2="1" y2=".4">
-      <stop stop-color="#090f1b"/>
-      <stop offset="1" stop-color="#0b1932"/>
-    </linearGradient>
-    <radialGradient id="light">
-      <stop stop-color="#2068e0" stop-opacity=".32"/>
-      <stop offset="1" stop-color="#2068e0" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow">
-      <stop stop-color="#42ffe0" stop-opacity=".34"/>
-      <stop offset="1" stop-color="#29ffd7" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="metal" x2=".18" y2="1">
-      <stop stop-color="#f4fbff"/>
-      <stop offset=".43" stop-color="#c3d9fb"/>
-      <stop offset="1" stop-color="#7396d4"/>
-    </linearGradient>
-    <linearGradient id="steel">
-      <stop stop-color="#547dbb"/>
-      <stop offset=".2" stop-color="#a4c4f3"/>
-      <stop offset=".65" stop-color="#6686bd"/>
-      <stop offset=".85" stop-color="#374e83"/>
-      <stop offset="1" stop-color="#1c3159"/>
-    </linearGradient>
-    <linearGradient id="blue" x2=".3" y2="1">
-      <stop stop-color="#68b6ff"/>
-      <stop offset=".5" stop-color="#337afe"/>
-      <stop offset="1" stop-color="#1744ad"/>
-    </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#83bcff" opacity=".25"/>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E242E" stroke-width="0.75" />
     </pattern>
-    <pattern id="floor" width="80" height="32" patternUnits="userSpaceOnUse">
-      <path d="M0 16 40 0 80 16 40 32Z" fill="none" stroke="#689de9" stroke-opacity=".22"/>
-    </pattern>
-    <linearGradient id="fade">
-      <stop stop-color="white" stop-opacity="0"/>
-      <stop offset=".3" stop-color="white"/>
-      <stop offset=".9" stop-color="white"/>
-      <stop offset="1" stop-color="white" stop-opacity="0"/>
-    </linearGradient>
-    <mask id="grid">
-      <rect x="550" width="650" height="340" fill="url(#fade)"/>
+
+
+    <radialGradient id="gridMaskGrad" cx="72%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="900" height="220" fill="url(#gridMaskGrad)" />
     </mask>
-    <g id="bearing">
-      <circle r="40" fill="#14274a" stroke="#95b8f0" stroke-width="2"/>
-      <circle r="34" fill="url(#blue)" stroke="#091d46" stroke-width="3"/>
-      <circle r="26" fill="#101f3e" stroke="#95ceff" stroke-width="1.5"/>
-      <circle r="21" fill="#223964" stroke="#4876ae" stroke-width="1.5" stroke-dasharray="2 4"/>
-      <circle r="14" fill="url(#metal)"/>
-      <path d="M-7 0-3.5-6H3.5L7 0 3.5 6H-3.5Z" fill="#254276"/>
-    </g>
-    <path id="cross" d="M-6 0H6M0-6V6" fill="none" stroke="#75a8ed" stroke-width="1.5"/>
-    <clipPath id="panel">
-      <rect width="1200" height="340" rx="22"/>
-    </clipPath>
+
+
+    <radialGradient id="ambientGlow" cx="745" cy="110" r="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#58A6FF" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
+    </radialGradient>
+
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#E4E4E7" />
+      <stop offset="100%" stop-color="#A1A1AA" />
+    </linearGradient>
+
+
+    <linearGradient id="topEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0" />
+      <stop offset="28%" stop-color="#58A6FF" stop-opacity="0.55" />
+      <stop offset="72%" stop-color="#58A6FF" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
+    </linearGradient>
+
+
+    <linearGradient id="armGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52525B" />
+      <stop offset="55%" stop-color="#A1A1AA" />
+      <stop offset="100%" stop-color="#58A6FF" />
+    </linearGradient>
   </defs>
 
-  <g clip-path="url(#panel)">
-    <rect width="1200" height="340" fill="url(#background)"/>
-    <ellipse cx="947" cy="170" rx="387" ry="288" fill="url(#light)"/>
-    <g mask="url(#grid)">
-      <rect x="550" width="650" height="240" fill="url(#dots)"/>
-      <rect x="550" y="240" width="650" height="100" fill="url(#floor)"/>
-    </g>
-    <g fill="none" stroke="#6daaff" stroke-opacity=".35">
-      <circle cx="944" cy="228" r="214" stroke-dasharray="3 7"/>
-      <path d="M754 228A190 190 0 0 1 1134 228M699 228H1162M944 16V306" stroke-dasharray="8 6"/>
-      <path d="M1114 143a190 190 0 0 1 20 85" stroke-width="3"/>
-    </g>
-    <use href="#cross" x="1134" y="228"/>
-    <use href="#cross" x="944" y="38"/>
-    <use href="#cross" x="754" y="228"/>
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes pulseRing {
+      0% { r: 6; opacity: 0.7; }
+      100% { r: 16; opacity: 0; }
+    }
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .status-dot {
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    .effector-ring {
+      animation: pulseRing 2.8s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+    }
+    .orbit {
+      transform-origin: 745px 110px;
+      animation: slowSpin 48s linear infinite;
+    }
+  </style>
 
-    <!-- Profile -->
-    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-      <path fill="#58f3cf" d="M64 111 77 84H86L73 111ZM79 111 92 84H101L88 111ZM94 111 107 84H116L103 111Z"/>
-      <text x="134" y="106" font-size="23" font-weight="700" letter-spacing="3" fill="#58f3cf">AI ENGINEER<tspan dx="18" fill="#a2b9d9" font-weight="400" letter-spacing="0">@ iHub Robotics</tspan></text>
-      <text x="60" y="200" font-weight="700" font-size="76" letter-spacing="-3" fill="#f6faff">Mohasin Asif C K</text>
-      <text x="65" y="258" font-size="25" fill="#b9cde7">Robotics<tspan dx="22" fill="#659eee">/</tspan><tspan dx="22">Computer Vision</tspan><tspan dx="22" fill="#659eee">/</tspan><tspan dx="22">Edge AI</tspan></text>
-    </g>
 
-    <!-- Turntable and shoulder -->
-    <ellipse cx="953" cy="289" rx="118" ry="22" fill="#050c1c" opacity=".56"/>
-    <ellipse cx="944" cy="284" rx="96" ry="21" fill="none" stroke="#437cc8" stroke-dasharray="5 5"/>
-    <path d="M867 275Q944 245 1021 275V287C1021 310 867 310 867 287Z" fill="#112349" stroke="#557dba"/>
-    <path d="M867 275V281C867 303 1021 303 1021 281V275" fill="url(#blue)"/>
-    <path d="M867 275 883 253H1005L1021 275C1021 298 867 298 867 275" fill="url(#steel)"/>
-    <ellipse cx="944" cy="253" rx="61" ry="13" fill="#192e56" stroke="#a6caff"/>
-    <path d="M896 252V230H992V252C992 266 896 266 896 252" fill="url(#steel)"/>
-    <path d="M899 244Q926 254 960 250" fill="none" stroke="#5effda" stroke-width="3"/>
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="#0B0E14" stroke="#21262D" stroke-width="1.2" />
 
-    <!-- Arm links and cable harness -->
-    <path d="M995 232C1062 215 1111 131 1080 81S936 24 861 86" fill="none" stroke="#070f20" stroke-width="10"/>
-    <path d="M995 230C1062 213 1111 129 1080 79S936 22 861 84" fill="none" stroke="#385d96" stroke-width="2"/>
-    <g transform="translate(958 223) rotate(-57)">
-      <rect x="-28" y="-36" width="231" height="78" rx="35" fill="#1e3967" stroke="#6392db"/>
-      <path d="M0-40H56L80-30H167V31H69L47 39H0Z" fill="url(#metal)" stroke="#bedfff"/>
-      <path d="M39 20 71 7H151V29H69L47 37H27Z" fill="#4c72ac"/>
-      <path d="M48-18H136L129-7H48Z" fill="#193666"/>
-      <path d="M56-13H97" stroke="#62f4d4" stroke-width="3"/>
-    </g>
-    <use href="#bearing" transform="translate(944 221) scale(1.09)"/>
-    <g transform="translate(1048 80) rotate(-7)">
-      <path d="M0-29H-74L-95-22H-200V29H-119L-92 37H0Z" fill="#284978" stroke="#4977bb"/>
-      <path d="M0-34H-80L-99-26H-199V18H-124L-98 27H0Z" fill="url(#metal)" stroke="#d5eaff"/>
-      <path d="M-183-18H-105L-92-23H-67L-77-4H-183Z" fill="url(#blue)"/>
-      <path d="M-95 5H-48M-90 11H-48M-85 17H-48" stroke="#304b79" stroke-width="3"/>
-      <path d="M-165-26V18M-159-26V18" stroke="#4c72af" stroke-width="2"/>
-    </g>
-    <use href="#bearing" x="1048" y="80"/>
 
-    <!-- Wrist, gripper and vision target -->
-    <path d="M853 96Q801 94 801 146" fill="none" stroke="#203d73" stroke-width="46"/>
-    <path d="M853 96Q801 94 801 146" fill="none" stroke="url(#metal)" stroke-width="33"/>
-    <use href="#bearing" transform="translate(849 104) scale(.61)"/>
-    <rect x="782" y="135" width="38" height="14" rx="3" fill="url(#steel)"/>
-    <rect x="773" y="147" width="56" height="17" rx="4" fill="#172d53" stroke="#80adf0"/>
-    <path d="M791 155H811" stroke="#5efcdb" stroke-width="3"/>
-    <path d="M782 164 763 184V210L774 216V190L794 171V164ZM820 164 839 184V210L828 216V190L808 171V164Z" fill="url(#metal)" stroke="#8caee0"/>
-    <ellipse cx="801" cy="264" rx="51" ry="10" fill="#09192b"/>
-    <circle cx="801" cy="228" r="85" fill="url(#glow)"/>
-    <g stroke="#8bffe7" stroke-linejoin="round">
-      <path d="M779 214 801 203 823 214 801 225Z" fill="#a5ffeb"/>
-      <path d="M779 214 801 225V251L779 239Z" fill="#3be8bd"/>
-      <path d="M823 214 801 225V251L823 239Z" fill="#0fae99"/>
-    </g>
-    <path d="M748 206V193H761M841 193H854V206M748 245V258H761M841 258H854V245" stroke="#5dffdb" stroke-width="2.5" fill="none"/>
+  <rect x="40" y="1" width="820" height="1.2" fill="url(#topEdge)" />
+
+
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#grid)" mask="url(#gridMask)" />
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#ambientGlow)" />
+
+
+  <g fill="none">
+
+    <line x1="650" y1="110" x2="840" y2="110" stroke="#21262D" stroke-width="1" />
+    <line x1="745" y1="22" x2="745" y2="198" stroke="#21262D" stroke-width="1" />
+
+
+    <circle cx="745" cy="110" r="76" stroke="#21262D" stroke-width="1" stroke-dasharray="3 6" class="orbit" />
+    <circle cx="745" cy="110" r="48" stroke="#1E242E" stroke-width="1" />
+    <circle cx="745" cy="110" r="20" stroke="#21262D" stroke-width="1" />
+
+
+    <line x1="686" y1="162" x2="718" y2="162" stroke="#52525B" stroke-width="2" stroke-linecap="round" />
+    <path d="M 694 162 L 702 152 L 710 162" stroke="#52525B" stroke-width="1.4" stroke-linejoin="round" />
+
+
+    <polyline points="702,152 738,108 790,74" stroke="url(#armGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+
+    <line x1="790" y1="74" x2="790" y2="110" stroke="#58A6FF" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="2 3" />
+    <line x1="745" y1="74" x2="790" y2="74" stroke="#58A6FF" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="2 3" />
+
+
+    <circle cx="702" cy="152" r="4" fill="#0B0E14" stroke="#71717A" stroke-width="1.8" />
+    <circle cx="738" cy="108" r="4.5" fill="#0B0E14" stroke="#D4D4D8" stroke-width="1.8" />
+
+
+    <circle cx="790" cy="74" r="6" stroke="#58A6FF" stroke-width="1.2" class="effector-ring" />
+    <circle cx="790" cy="74" r="4.5" fill="#58A6FF" />
+
+
+    <text x="802" y="70" class="mono" font-size="9.5" fill="#58A6FF" opacity="0.85">EE [x,y,z]</text>
+    <text x="748" y="122" class="mono" font-size="9" fill="#52525B">IK::02</text>
+    <text x="660" y="182" class="mono" font-size="9" fill="#3F3F46">SIM → EDGE</text>
+  </g>
+
+
+  <g>
+
+    <rect x="52" y="34" width="256" height="25" rx="12.5" fill="#121721" stroke="#21262D" stroke-width="1" />
+    <circle cx="68" cy="46.5" r="3.5" fill="#58A6FF" class="status-dot" />
+    <text x="81" y="50" class="mono" font-size="10.5" font-weight="500" letter-spacing="1.1" fill="#C9D1D9">AI ENGINEER @ IHUB ROBOTICS</text>
+
+
+    <text x="50" y="106" class="sans" font-size="40" font-weight="700" letter-spacing="-0.8" fill="url(#nameGrad)">Mohasin Asif C K</text>
+
+
+    <text x="52" y="136" class="sans" font-size="15.5" font-weight="400" fill="#8B949E">
+      Physical AI  <tspan fill="#30363D">·</tspan>  Robotics Perception  <tspan fill="#30363D">·</tspan>  Edge LLMs &amp; RAG
+    </text>
+
+
+    <line x1="52" y1="158" x2="540" y2="158" stroke="#181D26" stroke-width="1" />
+    <text x="52" y="180" class="mono" font-size="10.5" letter-spacing="0.9" fill="#6E7681">
+      KOCHI, INDIA  <tspan fill="#30363D">/</tspan>  NVIDIA JETSON &amp; THOR  <tspan fill="#30363D">/</tspan>  ROS 2 · MUJOCO · PYTORCH
+    </text>
   </g>
 </svg>
