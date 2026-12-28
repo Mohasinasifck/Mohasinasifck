@@ -1,1 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Mohasin Asif C K — AI Engineer at iHub Robotics</title>
+  <desc id="description">Robotics, computer vision and edge AI. A robotic arm reaches for a mint cube framed by a vision tracker.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".4">
+      <stop stop-color="#090f1b"/>
+      <stop offset="1" stop-color="#0b1932"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#2068e0" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#2068e0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#42ffe0" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#29ffd7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x2=".18" y2="1">
+      <stop stop-color="#f4fbff"/>
+      <stop offset=".43" stop-color="#c3d9fb"/>
+      <stop offset="1" stop-color="#7396d4"/>
+    </linearGradient>
+    <linearGradient id="steel">
+      <stop stop-color="#547dbb"/>
+      <stop offset=".2" stop-color="#a4c4f3"/>
+      <stop offset=".65" stop-color="#6686bd"/>
+      <stop offset=".85" stop-color="#374e83"/>
+      <stop offset="1" stop-color="#1c3159"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".3" y2="1">
+      <stop stop-color="#68b6ff"/>
+      <stop offset=".5" stop-color="#337afe"/>
+      <stop offset="1" stop-color="#1744ad"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#83bcff" opacity=".25"/>
+    </pattern>
+    <pattern id="floor" width="80" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 16 40 0 80 16 40 32Z" fill="none" stroke="#689de9" stroke-opacity=".22"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".3" stop-color="white"/>
+      <stop offset=".9" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="grid">
+      <rect x="550" width="650" height="340" fill="url(#fade)"/>
+    </mask>
+    <g id="bearing">
+      <circle r="40" fill="#14274a" stroke="#95b8f0" stroke-width="2"/>
+      <circle r="34" fill="url(#blue)" stroke="#091d46" stroke-width="3"/>
+      <circle r="26" fill="#101f3e" stroke="#95ceff" stroke-width="1.5"/>
+      <circle r="21" fill="#223964" stroke="#4876ae" stroke-width="1.5" stroke-dasharray="2 4"/>
+      <circle r="14" fill="url(#metal)"/>
+      <path d="M-7 0-3.5-6H3.5L7 0 3.5 6H-3.5Z" fill="#254276"/>
+    </g>
+    <path id="cross" d="M-6 0H6M0-6V6" fill="none" stroke="#75a8ed" stroke-width="1.5"/>
+    <clipPath id="panel">
+      <rect width="1200" height="340" rx="22"/>
+    </clipPath>
+  </defs>
 
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="340" fill="url(#background)"/>
+    <ellipse cx="947" cy="170" rx="387" ry="288" fill="url(#light)"/>
+    <g mask="url(#grid)">
+      <rect x="550" width="650" height="240" fill="url(#dots)"/>
+      <rect x="550" y="240" width="650" height="100" fill="url(#floor)"/>
+    </g>
+    <g fill="none" stroke="#6daaff" stroke-opacity=".35">
+      <circle cx="944" cy="228" r="214" stroke-dasharray="3 7"/>
+      <path d="M754 228A190 190 0 0 1 1134 228M699 228H1162M944 16V306" stroke-dasharray="8 6"/>
+      <path d="M1114 143a190 190 0 0 1 20 85" stroke-width="3"/>
+    </g>
+    <use href="#cross" x="1134" y="228"/>
+    <use href="#cross" x="944" y="38"/>
+    <use href="#cross" x="754" y="228"/>
+
+    <!-- Profile -->
+    <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <path fill="#58f3cf" d="M64 111 77 84H86L73 111ZM79 111 92 84H101L88 111ZM94 111 107 84H116L103 111Z"/>
+      <text x="134" y="106" font-size="23" font-weight="700" letter-spacing="3" fill="#58f3cf">AI ENGINEER<tspan dx="18" fill="#a2b9d9" font-weight="400" letter-spacing="0">@ iHub Robotics</tspan></text>
+      <text x="60" y="200" font-weight="700" font-size="76" letter-spacing="-3" fill="#f6faff">Mohasin Asif C K</text>
+      <text x="65" y="258" font-size="25" fill="#b9cde7">Robotics<tspan dx="22" fill="#659eee">/</tspan><tspan dx="22">Computer Vision</tspan><tspan dx="22" fill="#659eee">/</tspan><tspan dx="22">Edge AI</tspan></text>
+    </g>
+
+    <!-- Turntable and shoulder -->
+    <ellipse cx="953" cy="289" rx="118" ry="22" fill="#050c1c" opacity=".56"/>
+    <ellipse cx="944" cy="284" rx="96" ry="21" fill="none" stroke="#437cc8" stroke-dasharray="5 5"/>
+    <path d="M867 275Q944 245 1021 275V287C1021 310 867 310 867 287Z" fill="#112349" stroke="#557dba"/>
+    <path d="M867 275V281C867 303 1021 303 1021 281V275" fill="url(#blue)"/>
+    <path d="M867 275 883 253H1005L1021 275C1021 298 867 298 867 275" fill="url(#steel)"/>
+    <ellipse cx="944" cy="253" rx="61" ry="13" fill="#192e56" stroke="#a6caff"/>
+    <path d="M896 252V230H992V252C992 266 896 266 896 252" fill="url(#steel)"/>
+    <path d="M899 244Q926 254 960 250" fill="none" stroke="#5effda" stroke-width="3"/>
+
+    <!-- Arm links and cable harness -->
+    <path d="M995 232C1062 215 1111 131 1080 81S936 24 861 86" fill="none" stroke="#070f20" stroke-width="10"/>
+    <path d="M995 230C1062 213 1111 129 1080 79S936 22 861 84" fill="none" stroke="#385d96" stroke-width="2"/>
+    <g transform="translate(958 223) rotate(-57)">
+      <rect x="-28" y="-36" width="231" height="78" rx="35" fill="#1e3967" stroke="#6392db"/>
+      <path d="M0-40H56L80-30H167V31H69L47 39H0Z" fill="url(#metal)" stroke="#bedfff"/>
+      <path d="M39 20 71 7H151V29H69L47 37H27Z" fill="#4c72ac"/>
+      <path d="M48-18H136L129-7H48Z" fill="#193666"/>
+      <path d="M56-13H97" stroke="#62f4d4" stroke-width="3"/>
+    </g>
+    <use href="#bearing" transform="translate(944 221) scale(1.09)"/>
+    <g transform="translate(1048 80) rotate(-7)">
+      <path d="M0-29H-74L-95-22H-200V29H-119L-92 37H0Z" fill="#284978" stroke="#4977bb"/>
+      <path d="M0-34H-80L-99-26H-199V18H-124L-98 27H0Z" fill="url(#metal)" stroke="#d5eaff"/>
+      <path d="M-183-18H-105L-92-23H-67L-77-4H-183Z" fill="url(#blue)"/>
+      <path d="M-95 5H-48M-90 11H-48M-85 17H-48" stroke="#304b79" stroke-width="3"/>
+      <path d="M-165-26V18M-159-26V18" stroke="#4c72af" stroke-width="2"/>
+    </g>
+    <use href="#bearing" x="1048" y="80"/>
+
+    <!-- Wrist, gripper and vision target -->
+    <path d="M853 96Q801 94 801 146" fill="none" stroke="#203d73" stroke-width="46"/>
+    <path d="M853 96Q801 94 801 146" fill="none" stroke="url(#metal)" stroke-width="33"/>
+    <use href="#bearing" transform="translate(849 104) scale(.61)"/>
+    <rect x="782" y="135" width="38" height="14" rx="3" fill="url(#steel)"/>
+    <rect x="773" y="147" width="56" height="17" rx="4" fill="#172d53" stroke="#80adf0"/>
+    <path d="M791 155H811" stroke="#5efcdb" stroke-width="3"/>
+    <path d="M782 164 763 184V210L774 216V190L794 171V164ZM820 164 839 184V210L828 216V190L808 171V164Z" fill="url(#metal)" stroke="#8caee0"/>
+    <ellipse cx="801" cy="264" rx="51" ry="10" fill="#09192b"/>
+    <circle cx="801" cy="228" r="85" fill="url(#glow)"/>
+    <g stroke="#8bffe7" stroke-linejoin="round">
+      <path d="M779 214 801 203 823 214 801 225Z" fill="#a5ffeb"/>
+      <path d="M779 214 801 225V251L779 239Z" fill="#3be8bd"/>
+      <path d="M823 214 801 225V251L823 239Z" fill="#0fae99"/>
+    </g>
+    <path d="M748 206V193H761M841 193H854V206M748 245V258H761M841 258H854V245" stroke="#5dffdb" stroke-width="2.5" fill="none"/>
+  </g>
+</svg>
